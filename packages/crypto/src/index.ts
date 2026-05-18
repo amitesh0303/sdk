@@ -2,6 +2,16 @@ export * from "./crypto";
 export * from "./turnkey";
 export * from "./proof";
 export {
+  verifyTurnkeyWebhookSignature,
+  type TurnkeyWebhookBody,
+  type TurnkeyWebhookHeaders,
+  type TurnkeyWebhookVerificationFailure,
+  type TurnkeyWebhookVerificationKey,
+  type TurnkeyWebhookVerificationResult,
+  type TurnkeyWebhookVerificationSuccess,
+  type VerifyTurnkeyWebhookSignatureParams,
+} from "./webhooks";
+export {
   PRODUCTION_SIGNER_SIGN_PUBLIC_KEY,
   PRODUCTION_NOTARIZER_SIGN_PUBLIC_KEY,
   PRODUCTION_TLS_FETCHER_ENCRYPT_PUBLIC_KEY,
