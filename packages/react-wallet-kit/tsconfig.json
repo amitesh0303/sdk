@@ -6,6 +6,8 @@
     "tsBuildInfoFile": "./.cache/.tsbuildinfo",
     "lib": ["dom"],
     "jsx": "react-jsx",
+    "module": "esnext",
+    "moduleResolution": "bundler",
     "paths": {
       "@polyfills/*": ["./src/__polyfills__/*"],
       "@constants": ["./src/constants"],

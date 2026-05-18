@@ -4,6 +4,8 @@
     "outDir": "./dist",
     "rootDir": "./src",
     "tsBuildInfoFile": "./.cache/.tsbuildinfo",
+    "module": "esnext",
+    "moduleResolution": "bundler",
     "lib": ["dom"],
     "skipLibCheck": true,
     "allowJs": false,

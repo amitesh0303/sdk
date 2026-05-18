@@ -1,9 +1,9 @@
 {
-  "extends": "../../tsconfig.base.json",
+  "extends": "./tsconfig.json",
   "compilerOptions": {
     "noEmit": true,
-    "tsBuildInfoFile": "./.cache/.typecheck.tsbuildinfo",
-    "lib": ["ES2021", "DOM"]
+    "tsBuildInfoFile": "./.cache/.typecheck.tsbuildinfo"
   },
-  "include": ["src/**/*.ts", "src/**/*.js", "src/**/*.json"]
+  "include": ["src/**/*.ts", "src/**/*.js", "src/**/*.json", "src/**/*.mts", "src/**/*.mjs"]
 }
+

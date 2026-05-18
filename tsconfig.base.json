@@ -9,6 +9,7 @@
     "isolatedModules": true,
     "noPropertyAccessFromIndexSignature": false,
     "resolveJsonModule": true,
-    "sourceMap": true
+    "sourceMap": true,
+    "moduleResolution": "nodenext"
   }
 }
