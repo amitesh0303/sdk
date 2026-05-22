@@ -270,7 +270,7 @@ export default function SwapPage() {
     });
     setSwapHash(sendTransactionResponse!);
 
-    const receipt = await viemPublicClient!.waitForTransactionReceipt({
+    await viemPublicClient!.waitForTransactionReceipt({
       hash: sendTransactionResponse!,
     });
     setSwapping(false);
